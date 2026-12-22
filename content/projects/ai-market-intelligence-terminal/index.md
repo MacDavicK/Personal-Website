@@ -20,7 +20,7 @@ links:
     url: https://github.com/MacDavicK/Market-Analysis-Tool
     label: Code
 featured: true
-status: "In Development: LLM Council live, RAG layer in progress"
+status: "In Development"
 role: "Solo Builder"
 team_size: 1
 highlights:
