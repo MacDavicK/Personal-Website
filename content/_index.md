@@ -47,6 +47,8 @@ sections:
       title: "Projects"
       subtitle: "Production systems, AI architectures, and tools I have built"
       count: 0
+      sort_by: Weight
+      sort_ascending: true
       filters:
         folders:
           - projects
@@ -125,14 +127,28 @@ sections:
               icon: devicon/docker
         - name: AI & Automation
           items:
-            - name: TensorFlow
-              icon: devicon/tensorflow
+            - name: LangGraph
+              icon: link
             - name: LangChain
               icon: link
             - name: Pinecone
               icon: circle-stack
             - name: n8n
               icon: bolt
+            - name: OpenRouter
+              icon: arrows-right-left
+        - name: Platforms
+          items:
+            - name: Supabase
+              icon: devicon/supabase
+            - name: Railway
+              icon: devicon/railway
+            - name: AWS
+              icon: devicon/amazonwebservices
+        - name: Academic (coursework)
+          items:
+            - name: TensorFlow
+              icon: devicon/tensorflow
     design:
       style: grid
       show_levels: false
@@ -149,6 +165,17 @@ sections:
       title: Experience
       date_format: Jan 2006
       items:
+        - title: Full-Stack Software Engineer Intern
+          company: Ecoservity Inc
+          company_url: ''
+          company_logo: ''
+          location: United States (remote)
+          date_start: '2026-08-01'
+          date_end: '2027-01-31'
+          description: |2-
+            * Shipped a fix to search on the company's product catalog site
+            * Set up the starter repository for an internal AI tool
+            * Ran an audit of how AI assistants answer questions about the company's product
         - title: AI Engineering Fellow (Cohort 3)
           company: Outskill
           company_url: 'https://www.outskill.com'
@@ -193,37 +220,17 @@ sections:
       spacing:
         padding: ["4rem", "0", "4rem", "0"]
 
-  - block: collection
-    id: blog
-    content:
-      title: Recent Posts
-      subtitle: 'Notes on AI engineering, automation, and building in production'
-      text: ''
-      filters:
-        folders:
-          - blog
-        exclude_featured: false
-      count: 3
-      order: desc
-    design:
-      view: card
-      columns: 3
-      background:
-        color:
-          light: "#ffffff"
-          dark: "#0d0d12"
-      spacing:
-        padding: ["4rem", "0", "4rem", "0"]
-
   - block: contact-info
     id: contact
     content:
       title: Get In Touch
       subtitle: "Open to full-time roles and freelance work"
       text: |-
-        I am based in Mumbai and open to software and AI engineering roles in
-        India, Malaysia, and Singapore, as well as freelance projects. If you
-        want to discuss a role or a build, reach out.
+        I'm based in Mumbai and moving to Kuala Lumpur in February 2027 to start
+        a Master of Artificial Intelligence at Monash University Malaysia. I'm
+        open to AI and software engineering roles in Malaysia and Singapore, and
+        to freelance builds. If you want to talk about a role or a project,
+        reach out.
       email: jkavish20@gmail.com
       autolink: true
     design:

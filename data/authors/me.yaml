@@ -8,7 +8,7 @@ name:
 postnominals: []
 status:
   icon: "💻"
-role: AI & Full-Stack Software Engineer
+role: AI Engineer
 email: jkavish20@gmail.com
 bio: |
   Software engineer building AI systems and full-stack web applications.
@@ -34,6 +34,11 @@ interests:
   - Fintech Platforms
 
 education:
+  - degree: Master of Artificial Intelligence (starting Feb 2027)
+    institution: Monash University Malaysia, Kuala Lumpur
+    start: 2027-02-01
+    summary: |
+      Incoming student, February 2027 intake.
   - degree: B.E. (Honours) Electronic & Electrical Engineering, Computer Engineering major (GPA 6.45/7.0)
     institution: University of Adelaide, Australia
     start: 2019-02-01
@@ -47,6 +52,15 @@ education:
     summary: ""
 
 experience:
+  - role: Full-Stack Software Engineer Intern
+    org: Ecoservity Inc (US, remote)
+    start: 2026-08-01
+    end: 2027-01-31
+    summary: |
+      Full-stack and AI work for a US software company in the SAP space.
+      Shipped a fix to search on the company's product catalog site, set up
+      the starter repository for an internal AI tool, and ran an audit of how
+      AI assistants answer questions about the company's product.
   - role: AI Engineering Fellow (Cohort 3)
     org: Outskill
     start: 2025-09-01

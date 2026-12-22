@@ -1,4 +1,5 @@
 ---
+weight: 1
 title: "AI Market Intelligence Terminal"
 date: 2026-02-01
 summary: "Multi-LLM council architecture delivering daily market intelligence across Indian equities, crypto, US markets, and commodities"
@@ -19,7 +20,7 @@ links:
     url: https://github.com/MacDavicK/Market-Analysis-Tool
     label: Code
 featured: true
-status: "In Development"
+status: "In Development: LLM Council live, RAG layer in progress"
 role: "Solo Builder"
 team_size: 1
 highlights:

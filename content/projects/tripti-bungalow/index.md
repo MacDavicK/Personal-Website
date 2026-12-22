@@ -1,4 +1,5 @@
 ---
+weight: 4
 title: "Tripti Bungalow - Property Booking Platform"
 date: 2026-03-01
 summary: "End-to-end vacation property booking and management platform with DPDP Act 2023 compliance built in from day one"

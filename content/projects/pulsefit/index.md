@@ -1,4 +1,5 @@
 ---
+weight: 3
 title: "PulseFit - AI Fitness Tracker"
 date: 2025-11-01
 summary: "Cross-platform fitness app with computer vision meal analysis and LLM-powered workout coaching"

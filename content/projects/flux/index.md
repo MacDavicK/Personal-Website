@@ -1,4 +1,5 @@
 ---
+weight: 2
 title: "Flux - AI Goal Management"
 date: 2026-01-29
 summary: "AI-powered goal and task management app; Technical Lead on a six-person fellowship capstone presented at demo day in Bengaluru"

@@ -1,4 +1,5 @@
 ---
+weight: 5
 title: "Rupee Heroes Fintech Platform"
 date: 2024-09-01
 summary: "Complete revamp of a fintech lending platform: legacy architecture to modern stack with a 35% performance gain"
