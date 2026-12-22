@@ -1,4 +1,5 @@
 ---
+weight: 7
 title: "Python API Reference Project"
 date: 2024-03-01
 summary: "Reference implementation of API development practices: error handling, authentication, and documentation"

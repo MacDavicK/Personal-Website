@@ -1,4 +1,5 @@
 ---
+weight: 6
 title: "CryptoTrading Bot"
 date: 2024-06-01
 summary: "Python bot tracking, analyzing, and alerting on major cryptocurrencies in INR and USD"
