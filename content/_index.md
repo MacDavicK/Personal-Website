@@ -226,11 +226,9 @@ sections:
       title: Get In Touch
       subtitle: "Open to full-time roles and freelance work"
       text: |-
-        I'm based in Mumbai and moving to Kuala Lumpur in February 2027 to start
-        a Master of Artificial Intelligence at Monash University Malaysia. I'm
-        open to AI and software engineering roles in Malaysia and Singapore, and
-        to freelance builds. If you want to talk about a role or a project,
-        reach out.
+        I'm based in Mumbai and open to AI and software engineering roles in
+        Malaysia and Singapore, and to freelance builds. If you want to talk
+        about a role or a project, reach out.
       email: jkavish20@gmail.com
       autolink: true
     design:
